@@ -7,23 +7,23 @@ class Und < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bayshores/und/releases/download/v0.2.0/und-aarch64-apple-darwin"
-      sha256 "f5a65bb196099d96fd67d13d99fa9ec7c17a887f28ce386e8b275b549d648c6a"
+      url "https://github.com/bayshores/und/releases/download/v0.2.1/und-aarch64-apple-darwin"
+      sha256 "051332dccb7e8ad8119c9c3ca2f23523210323c0ada1573dad4907ea660344f1"
     end
     on_intel do
-      url "https://github.com/bayshores/und/releases/download/v0.2.0/und-x86_64-apple-darwin"
-      sha256 "b92066a1e3556334c50a6a43ef072df3d80473937aecb68ccbce78bfefa2f7cc"
+      url "https://github.com/bayshores/und/releases/download/v0.2.1/und-x86_64-apple-darwin"
+      sha256 "fc813888b904a93efd7e4ea02c1e35831dee16b4cd7ca9a2b71db26431f14771"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bayshores/und/releases/download/v0.2.0/und-aarch64-unknown-linux-gnu"
-      sha256 "f669b6124a51142c8ff81a6b3047ae540197a7c1be0e84afad4c6746ac1049f9"
+      url "https://github.com/bayshores/und/releases/download/v0.2.1/und-aarch64-unknown-linux-gnu"
+      sha256 "c006011fd2ba073331b7297b7d22e9c921237428017e23b3e3a8f5d8fff643b3"
     end
     on_intel do
-      url "https://github.com/bayshores/und/releases/download/v0.2.0/und-x86_64-unknown-linux-gnu"
-      sha256 "68437878c6286237ce12ea8a64f0b0b466167085e948d372f4367a9a6f30d74c"
+      url "https://github.com/bayshores/und/releases/download/v0.2.1/und-x86_64-unknown-linux-gnu"
+      sha256 "4f5e69385d08e935b2018b820d49cf1bfc6849e75fbf5be5445234df0e632821"
     end
   end
 

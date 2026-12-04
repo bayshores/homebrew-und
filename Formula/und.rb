@@ -7,23 +7,23 @@ class Und < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bayshores/und/releases/download/v0.2.3/und-cli-mac-apple-silicon"
-      sha256 "093e3c4239277bb0fc546d745723fb213ea174970ab05c640eceff48e7bb182c"
+      url "https://github.com/bayshores/und/releases/download/v0.2.4/und-cli-mac-apple-silicon"
+      sha256 "5dd1e8fe2b0c1fef5f489fe9462f697ca416e65fddad14a439a210167ee4651d"
     end
     on_intel do
-      url "https://github.com/bayshores/und/releases/download/v0.2.3/und-cli-mac-intel"
-      sha256 "e93dea7020a94d09b8d453105168b1b91f5269409c5a554ec3ff67f226086eb0"
+      url "https://github.com/bayshores/und/releases/download/v0.2.4/und-cli-mac-intel"
+      sha256 "9c3f30270fb475d921608f1b8c8d6bce4f83ed5d736609ba396785306d1ecb04"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bayshores/und/releases/download/v0.2.3/und-cli-linux-arm64"
-      sha256 "99ed3bc5fb45e0959b10096bdd7028d26812113b8e121ba9d55b522fcf57889f"
+      url "https://github.com/bayshores/und/releases/download/v0.2.4/und-cli-linux-arm64"
+      sha256 "55d211948d4fb7b2cb0db575688e51e5c479744071efcdca8f086fbb9ab07780"
     end
     on_intel do
-      url "https://github.com/bayshores/und/releases/download/v0.2.3/und-cli-linux-x64"
-      sha256 "6a36f26bf229cd76a4334f7fb1cc4f64f2f24aa53ad5f1472a706e0f572bb0ce"
+      url "https://github.com/bayshores/und/releases/download/v0.2.4/und-cli-linux-x64"
+      sha256 "2ec86a830564fda31527b8a0256939dc8b48f7461d5b32852a78e90d9f219b61"
     end
   end
 

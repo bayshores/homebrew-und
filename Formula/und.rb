@@ -7,28 +7,28 @@ class Und < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bayshores/und/releases/download/v0.2.1/und-aarch64-apple-darwin"
-      sha256 "051332dccb7e8ad8119c9c3ca2f23523210323c0ada1573dad4907ea660344f1"
+      url "https://github.com/bayshores/und/releases/download/v0.2.2/und-cli-mac-apple-silicon"
+      sha256 "4136ba4905b3454d310e066a80f40dce5f48fdf05076f4fb93c102158d0ff624"
     end
     on_intel do
-      url "https://github.com/bayshores/und/releases/download/v0.2.1/und-x86_64-apple-darwin"
-      sha256 "fc813888b904a93efd7e4ea02c1e35831dee16b4cd7ca9a2b71db26431f14771"
+      url "https://github.com/bayshores/und/releases/download/v0.2.2/und-cli-mac-intel"
+      sha256 "ba2e144006de586b187dc8d3d258eeaf1b9e41719661deebb4977c261014cfe4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bayshores/und/releases/download/v0.2.1/und-aarch64-unknown-linux-gnu"
-      sha256 "c006011fd2ba073331b7297b7d22e9c921237428017e23b3e3a8f5d8fff643b3"
+      url "https://github.com/bayshores/und/releases/download/v0.2.2/und-cli-linux-arm64"
+      sha256 "8eec650a4a2dc722f66173533100bac656ddbb3869f0c4d6668fac7d46e41153"
     end
     on_intel do
-      url "https://github.com/bayshores/und/releases/download/v0.2.1/und-x86_64-unknown-linux-gnu"
-      sha256 "4f5e69385d08e935b2018b820d49cf1bfc6849e75fbf5be5445234df0e632821"
+      url "https://github.com/bayshores/und/releases/download/v0.2.2/und-cli-linux-x64"
+      sha256 "326225ae266ed8b79e12d9e51bd021499997b2e9ac3b19fc16a5fcf798f3f492"
     end
   end
 
   def install
-    bin.install Dir["und-*"].first => "und"
+    bin.install Dir["und-cli-*"].first => "und"
   end
 
   test do
